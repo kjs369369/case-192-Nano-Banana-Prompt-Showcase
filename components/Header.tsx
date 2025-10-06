@@ -1,0 +1,34 @@
+import React from 'react';
+
+interface HeaderProps {
+  onOpenManual: () => void;
+}
+
+const Header: React.FC<HeaderProps> = ({ onOpenManual }) => {
+  return (
+    <header className="flex-shrink-0 bg-slate-800/50 p-4 border-b border-slate-700 flex items-center justify-between">
+      {/* Invisible placeholder for centering */}
+      <div className="w-8 h-8"></div>
+      
+      <h1 className="text-xl font-bold text-center flex justify-center items-center">
+        <span className="text-transparent bg-clip-text bg-gradient-to-r from-rose-400 to-red-400">
+          Nano Banana Prompt Showcase
+        </span>
+        <span className="text-yellow-400 ml-2">🍌</span>
+      </h1>
+
+      <button
+        onClick={onOpenManual}
+        className="w-8 h-8 flex items-center justify-center bg-slate-700/50 hover:bg-rose-700 rounded-full transition-colors"
+        aria-label="사용 가이드 열기"
+        title="사용 가이드"
+      >
+        <svg xmlns="http://www.w3.org/2000/svg" className="h-5 w-5 text-slate-300" fill="none" viewBox="0 0 24 24" stroke="currentColor" strokeWidth={2}>
+          <path strokeLinecap="round" strokeLinejoin="round" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+        </svg>
+      </button>
+    </header>
+  );
+};
+
+export default Header;

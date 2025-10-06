@@ -1,0 +1,5 @@
+{
+  "name": "case 192] Nano Banana Prompt Showcase",
+  "description": "An application to showcase various image generation and editing use cases with the Gemini Nano Banana model. Select a case, upload an image if required, and see the creative results.",
+  "requestFramePermissions": []
+}
